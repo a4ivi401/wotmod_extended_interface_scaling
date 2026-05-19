@@ -1,0 +1,12 @@
+<root>
+  <!-- Technical MOD ID -->
+  <id>f1nder.extended_interface_scaling</id>
+  <!-- Official Author -->
+  <author>f1nder</author>
+  <!-- Package version -->
+  <version>{{VERSION}}</version>
+  <!-- Human readable name -->
+  <name>Extended Interface Scaling</name>
+  <!-- Human readable description -->
+  <description>Custom UI scaling mod for Mir Tankov by f1nder</description>
+</root>
